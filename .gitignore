@@ -5,8 +5,10 @@ __pycache__/
 venv/
 env/
 .venv/
+.env
 
 # Database (NEVER upload your personal tokens/data to GitHub!)
+*.db
 planner.db
 
 # OS Files

@@ -1,3 +1,10 @@
-PyQt6>=6.11.0
-PyQt6-WebEngine>=6.11.0
-requests
+PyQt6>=6.6.0
+PyQt6-WebEngine>=6.6.0
+httpx>=0.27.0
+aiogram>=3.10.0
+python-dotenv>=1.0.1
+loguru>=0.7.2
+# Опционально для локального распознавания речи и ИИ:
+# faster-whisper>=1.0.3
+# vosk>=0.3.45
+# llama-cpp-python>=0.2.90
